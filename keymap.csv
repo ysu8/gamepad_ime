@@ -1,0 +1,159 @@
+l_shift,r_shift,left_thumb,right_thumb,output
+
+# --- あ行 ---
+off,off,neutral,neutral,a
+off,off,neutral,stick:left,i
+off,off,neutral,stick:up,u
+off,off,neutral,stick:right,e
+off,off,neutral,stick:down,o
+
+# --- か行 ---
+off,off,stick:left,neutral,ka
+off,off,stick:left,stick:left,ki
+off,off,stick:left,stick:up,ku
+off,off,stick:left,stick:right,ke
+off,off,stick:left,stick:down,ko
+off,off,stick:left,btn:x,kya
+off,off,stick:left,btn:y,kyu
+off,off,stick:left,btn:a,kyo
+
+# --- さ行 ---
+off,off,stick:up,neutral,sa
+off,off,stick:up,stick:left,si
+off,off,stick:up,stick:up,su
+off,off,stick:up,stick:right,se
+off,off,stick:up,stick:down,so
+off,off,stick:up,btn:x,sya
+off,off,stick:up,btn:y,syu
+off,off,stick:up,btn:a,syo
+
+# --- た行（てぃ含む） ---
+off,off,stick:right,neutral,ta
+off,off,stick:right,stick:left,ti
+off,off,stick:right,stick:up,tu
+off,off,stick:right,stick:right,te
+off,off,stick:right,stick:down,to
+off,off,stick:right,btn:x,tya
+off,off,stick:right,btn:y,tyu
+off,off,stick:right,btn:b,thi
+off,off,stick:right,btn:a,tyo
+
+# --- な行 ---
+off,off,stick:down,neutral,na
+off,off,stick:down,stick:left,ni
+off,off,stick:down,stick:up,nu
+off,off,stick:down,stick:right,ne
+off,off,stick:down,stick:down,no
+off,off,stick:down,btn:x,nya
+off,off,stick:down,btn:y,nyu
+off,off,stick:down,btn:a,nyo
+
+# --- は行 ---
+on,off,neutral,neutral,ha
+on,off,neutral,stick:left,hi
+on,off,neutral,stick:up,hu
+on,off,neutral,stick:right,he
+on,off,neutral,stick:down,ho
+on,off,neutral,btn:x,hya
+on,off,neutral,btn:y,hyu
+on,off,neutral,btn:a,hyo
+
+# --- ま行 ---
+on,off,stick:left,neutral,ma
+on,off,stick:left,stick:left,mi
+on,off,stick:left,stick:up,mu
+on,off,stick:left,stick:right,me
+on,off,stick:left,stick:down,mo
+on,off,stick:left,btn:x,mya
+on,off,stick:left,btn:y,myu
+on,off,stick:left,btn:a,myo
+
+# --- や行 ---
+on,off,stick:up,neutral,ya
+on,off,stick:up,stick:up,yu
+on,off,stick:up,stick:down,yo
+
+# --- ら行 ---
+on,off,stick:right,neutral,ra
+on,off,stick:right,stick:left,ri
+on,off,stick:right,stick:up,ru
+on,off,stick:right,stick:right,re
+on,off,stick:right,stick:down,ro
+on,off,stick:right,btn:x,rya
+on,off,stick:right,btn:y,ryu
+on,off,stick:right,btn:a,ryo
+
+# --- わ行・ん ---
+on,off,stick:down,neutral,wa
+on,off,stick:down,stick:up,nn
+on,off,stick:down,stick:down,wo
+
+# --- が行・ぎゃ行（か行 + r_shift） ---
+off,on,stick:left,neutral,ga
+off,on,stick:left,stick:left,gi
+off,on,stick:left,stick:up,gu
+off,on,stick:left,stick:right,ge
+off,on,stick:left,stick:down,go
+off,on,stick:left,btn:x,gya
+off,on,stick:left,btn:y,gyu
+off,on,stick:left,btn:a,gyo
+
+# --- ざ行・じゃ行（さ行 + r_shift） ---
+off,on,stick:up,neutral,za
+off,on,stick:up,stick:left,zi
+off,on,stick:up,stick:up,zu
+off,on,stick:up,stick:right,ze
+off,on,stick:up,stick:down,zo
+off,on,stick:up,btn:x,zya
+off,on,stick:up,btn:y,zyu
+off,on,stick:up,btn:a,zyo
+
+# --- だ行・ぢゃ行・でぃ（た行 + r_shift） ---
+off,on,stick:right,neutral,da
+off,on,stick:right,stick:left,di
+off,on,stick:right,stick:up,du
+off,on,stick:right,stick:right,de
+off,on,stick:right,stick:down,do
+off,on,stick:right,btn:x,dya
+off,on,stick:right,btn:y,dyu
+off,on,stick:right,btn:b,dhi
+off,on,stick:right,btn:a,dyo
+
+# --- ば行・びゃ行（は行 + r_shift） ---
+on,on,neutral,neutral,ba
+on,on,neutral,stick:left,bi
+on,on,neutral,stick:up,bu
+on,on,neutral,stick:right,be
+on,on,neutral,stick:down,bo
+on,on,neutral,btn:x,bya
+on,on,neutral,btn:y,byu
+on,on,neutral,btn:a,byo
+
+# --- ぱ行・ぴゃ行（は行シフト + pov:down） ---
+on,off,pov:down,neutral,pa
+on,off,pov:down,stick:left,pi
+on,off,pov:down,stick:up,pu
+on,off,pov:down,stick:right,pe
+on,off,pov:down,stick:down,po
+on,off,pov:down,btn:x,pya
+on,off,pov:down,btn:y,pyu
+on,off,pov:down,btn:a,pyo
+
+# --- ゔ行（あ行 + r_shift：ゔぃ含む） ---
+off,on,neutral,neutral,va
+off,on,neutral,stick:left,vi
+off,on,neutral,stick:up,vu
+off,on,neutral,stick:right,ve
+off,on,neutral,stick:down,vo
+
+# --- 編集・IME操作キー（十字キー） ---
+off,off,pov:left,neutral,<BS>
+off,off,pov:right,neutral,<Enter>
+off,off,pov:up,neutral,<Space>
+off,off,pov:down,neutral,<Esc>
+
+# 十字キー上 + 右スティックでカーソル移動・変換候補の移動
+off,off,pov:up,stick:left,<Left>
+off,off,pov:up,stick:up,<Up>
+off,off,pov:up,stick:right,<Right>
+off,off,pov:up,stick:down,<Down>
